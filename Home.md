@@ -1,0 +1,34 @@
+Welcome to the coursera-ahmed wiki!
+<!doctype html>
+<html dir="rtl">
+   <head>
+   <title>My first page HTML </title>
+   <meta charset="utf-8"/>
+    </head>
+   <body>
+   <!-- <body bgcolor="green">
+ <body background="cc.jpg">-->
+ 
+ <center>
+ <h1>مسلسل الهيبة الجزء الثاني </h1>
+ <h4>بطولة تيم حسن
+ <font color='red'>الفنانة القديرة منى واصف</font><br/>
+ <img src="heba.jpg" height="260" width="460"/>
+ <br/>
+ برومو مسلسل الهيبة الجزء الثاني 
+ <br/>
+   <video height="200" width="400" src="videoheba.mp4" controls="controls">
+ اعادة تحميل الصفحة
+ </video>
+ <br/>
+ <a href="https://l.laroza.net:2053/view.php?vid=EjVOiCEFi" target="_blank">رابط مشاهدة الحلقة الثانية</a>
+ <br/></h4>
+
+
+ </center>
+
+    </body>
+
+
+  
+</html>
